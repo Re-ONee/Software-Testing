@@ -81,6 +81,7 @@
     - Selenium
     - JUnit
     - TestNG
+    - [Agent QA](https://github.com/vostride/agent-qa) - Natural-language web and mobile QA with persistent test memory, a CLI, and an MCP server.
   - **Test Management Tools**
     - Jira
     - TestRail
